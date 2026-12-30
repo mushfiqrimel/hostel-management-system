@@ -1,0 +1,29 @@
+# Compiled Java files
+*.class
+out/
+bin/
+build/
+target/
+
+# Runtime data
+hostel_data.txt
+
+# Logs and archives
+*.log
+*.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
